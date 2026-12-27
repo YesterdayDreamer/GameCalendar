@@ -71,4 +71,14 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\Tests\Verify.ps1
 
 </details>
 
+## 致谢
+
+感谢 [GameCal](https://github.com/cyrahs/game-cal) 和 [StarRailAssistant（SRA）](https://github.com/Shasnow/starrailassistant.top) 的维护者。游戏日历通过这两个项目的公开接口获取多款游戏的活动日程，部分周常和轮换时间的计算也参考了 GameCal 的规则。
+
+也感谢长期整理和核对各款游戏日程的社区编辑与开发者。
+
+- 《明日方舟》的活动、寻访和保全派驻时间由 [PRTS](https://prts.wiki/) 整理，[anything-ics](https://github.com/SmallZombie/anything-ics) 也提供了活动订阅。
+- 《明日方舟：终末地》国服的活动和角色卡池时间可从 [AKEData](https://github.com/NagiYume/AKEDatabase) 维护的数据表中查到。
+- [GameKee](https://www.gamekee.com/) 社区维护了《蔚蓝档案》的活动日历和卡池信息，也为多款游戏整理了周历。
+
 [GPL-3.0-only](LICENSE) · [联网与第三方说明](THIRD_PARTY.md) · [参与开发](CONTRIBUTING.md)
