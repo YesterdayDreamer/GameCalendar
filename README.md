@@ -1,6 +1,6 @@
 # 游戏日历 · GameCalendar
 
-**[下载 Windows x64 便携版](docs/download.md)** · [v0.4.0 发布说明](docs/releases/v0.4.0.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
+**[下载 Windows x64 便携版](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.0 发布说明](docs/releases/v0.4.0.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
 
 游戏日历把多款游戏的活动排在同一条 Windows 桌面时间轴上。横条显示每个活动的起止时间，方便你看清哪些活动撞在同一天，哪些奖励还能等到周末再兑换。
 

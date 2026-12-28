@@ -1,6 +1,6 @@
 # GameCalendar
 
-**[Windows x64 download](docs/download.md)** · [v0.4.0 notes (中文)](docs/releases/v0.4.0.md) · [GPL-3.0-only](LICENSE) · [简体中文](README.md)
+**[Windows x64 download](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.0 notes (中文)](docs/releases/v0.4.0.md) · [GPL-3.0-only](LICENSE) · [简体中文](README.md)
 
 A Windows desktop timeline for game events. Compare overlapping events, see which shops will close next and keep separate deadlines for claiming rewards. GameCalendar runs independently of LittleCountdown.
 
