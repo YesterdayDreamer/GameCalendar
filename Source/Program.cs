@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Threading;
 using System.Windows;
@@ -96,6 +96,8 @@ namespace LittleCountdown
                 HypergryphAnnouncementTests.Run();
                 ExtraGamesTests.Run();
                 CalendarTimelineTests.Run();
+                CommunityCatalogTests.Run();
+                ReleaseUpdateTests.Run();
             }
             catch (Exception e) { Console.Error.WriteLine("Self test failed: " + e); return 1; }
             if (string.IsNullOrWhiteSpace(GameIds.Genshin) || GameIds.BuiltIn.Length == 0)

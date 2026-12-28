@@ -1,5 +1,7 @@
 # 游戏日历 · GameCalendar
 
+**[下载 Windows x64 便携版](docs/download.md)** · [v0.4.0 发布说明](docs/releases/v0.4.0.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
+
 游戏日历把多款游戏的活动排在同一条 Windows 桌面时间轴上。横条显示每个活动的起止时间，方便你看清哪些活动撞在同一天，哪些奖励还能等到周末再兑换。
 
 **内置 20 款游戏**，可以自己添加新游戏，也能给已有游戏补充信息源。游戏日历可以独立运行，无需安装小倒数。
@@ -25,12 +27,18 @@
 
 同一款游戏可以同时选官网和社区日历。只有区服、活动期次和截止节点都对应得上，日历才会合并重复记录。悬停可核对来源，有原文链接时双击即可打开。
 
+## 从社区目录安装日历
+
+想跟踪 Pokémon GO 社群日，或只看一支英雄联盟战队的比赛？打开 **游戏与插件 → 社区插件**，搜索游戏或战队。点「测试并预览」核对时间和来源，再点「确认安装」。勾选需要的订阅和「在日历中显示」，最后点「保存并同步」。
+
+[社区目录](docs/community.md)另收录 4 款游戏的 7 个公开订阅。目录可以离线浏览，测试和同步订阅时会联网。休赛期可能没有近期比赛。
+
 ## 添加自己的游戏和信息源
 
 在「游戏与插件」中点 **添加游戏**，填上名称。给已有游戏补来源时，直接选中它即可。
 
 - 点「添加信息源」，粘贴 **ICS 日历或 JSON 活动列表** 的订阅地址，支持 `https://` 和 `webcal://`。点「测试并预览」，确认时间后保存。
-- 也可以直接选本地的 `.ics` 或 `.json` 文件。用[示例活动列表](examples/events.json)试一下，预览中会看到「春日庆典」和晚一周结束的兑换商店。
+- 也可以直接选本地的 `.ics` 或 `.json` 文件。用[示例活动列表](examples/events.json)试一下，预览中会看到「春日庆典」和晚一周结束的兑换商店。示例日期在 2030 年，预览不受主窗口时间范围限制。
 - 要和朋友分享配置，点 **导出插件**，只勾选公开订阅，并确认网址中没有私人令牌。对方导入并确认来源后即可启用。插件只包含数据，不执行脚本。
 
 截图使用了本机的游戏图标，公开版默认显示简称。想换成图片，可以在「搜图标 / 网址」里搜索或粘贴官网地址，也能选择本地图片。
@@ -39,7 +47,7 @@
 
 ## 运行与常见问题
 
-适用于 Windows 10 / 11 x64，需要 .NET Framework 4.8。将 Windows 便携包完整解压到可写目录，双击 `GameCalendar.exe` 即可运行。
+适用于 Windows 10 / 11 x64，需要 .NET Framework 4.8。将 Windows 便携包完整解压到可写目录，双击 `GameCalendar.exe` 即可运行。右上角菜单或托盘里的「检查更新」可以查询正式版，程序不会自动替换文件。
 
 <details>
 <summary>来源失效或时间对不上，怎么查？</summary>
@@ -80,5 +88,6 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\Tests\Verify.ps1
 - 《明日方舟》的活动、寻访和保全派驻时间由 [PRTS](https://prts.wiki/) 整理，[anything-ics](https://github.com/SmallZombie/anything-ics) 也提供了活动订阅。
 - 《明日方舟：终末地》国服的活动和角色卡池时间可从 [AKEData](https://github.com/NagiYume/AKEDatabase) 维护的数据表中查到。
 - [GameKee](https://www.gamekee.com/) 社区维护了《蔚蓝档案》的活动日历和卡池信息，也为多款游戏整理了周历。
+- 感谢 [mmo-calendar](https://github.com/vmfunc/mmo-calendar)、[GO Calendar](https://github.com/othyn/go-calendar) 和 [esport_ics](https://github.com/snutij/esport_ics) 的维护者为社区目录提供可订阅的游戏活动与比赛赛程。
 
 [GPL-3.0-only](LICENSE) · [联网与第三方说明](THIRD_PARTY.md) · [参与开发](CONTRIBUTING.md)

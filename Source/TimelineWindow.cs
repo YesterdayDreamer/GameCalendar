@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.IO;
@@ -690,6 +690,9 @@ namespace LittleCountdown
                 catch { }
             };
             menu.Items.Add(dataFolder);
+            var checkUpdates = new MenuItem { Header = "检查更新…" };
+            checkUpdates.Click += delegate { ReleaseUpdates.Check(); };
+            menu.Items.Add(checkUpdates);
             menu.Items.Add(new Separator());
             MenuItem exit = new MenuItem { Header = "退出" };
             exit.Click += delegate { ExitApplication(); };
@@ -1806,6 +1809,7 @@ namespace LittleCountdown
             var diagnostics = new Forms.ToolStripMenuItem("复制桌面诊断");
             diagnostics.Click += delegate { Dispatcher.BeginInvoke(new Action(delegate { _desktopHost.CopyDiagnostics(); })); };
             menu.Items.Add(diagnostics);
+            menu.Items.Add(ReleaseUpdates.TrayItem(Dispatcher));
             menu.Items.Add(refresh);
             menu.Items.Add(settings);
             var plugins = new Forms.ToolStripMenuItem("游戏与插件");

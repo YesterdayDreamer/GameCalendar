@@ -40,7 +40,7 @@ namespace LittleCountdown
             var head=new StackPanel();
             head.Children.Add(Label("游戏与插件",21));
             summary=Label("",12,"#6B7782"); head.Children.Add(summary);
-            var tools=Pair(head,Row(ActionButton("导入插件",Import),ActionButton("＋ 添加游戏",NewGame,true)));
+            var tools=Pair(head,Row(ActionButton("社区插件",Browse),ActionButton("导入插件",Import),ActionButton("＋ 添加游戏",NewGame,true)));
             tools.Margin=new Thickness(0,0,0,11);DockPanel.SetDock(tools,Dock.Top);root.Children.Add(tools);
             var cancel=ActionButton("取消",delegate { DialogResult=false; });cancel.IsCancel=true;
             var bottom=Pair(Label("保存后自动同步。停用游戏可保留订阅和设置。",12,"#637386"),
@@ -242,12 +242,30 @@ namespace LittleCountdown
             var open=new Microsoft.Win32.OpenFileDialog{Filter="游戏日历插件|*.json"};
             if(open.ShowDialog(this)!=true)return;
             var item=CalendarPlugin.Import(Encoding.UTF8.GetString(PluginIO.ReadFile(open.FileName,262144)).TrimStart('\uFEFF'));
+            AddPlugin(item);
+        }
+        private void Browse()
+        {
+            var browser=new CommunityDialog {Owner=this};
+            if(browser.ShowDialog()==true) AddPlugin(browser.SelectedPlugin);
+        }
+        private void AddPlugin(CalendarPlugin item)
+        {
+            var target=MergePlugin(games,item);
+            if(!choices.ContainsKey(target.Id)) choices[target.Id]=new HashSet<string>();
+            current=target;RebuildList(true);ShowGame();panel.ScrollToTop();
+            MessageBox.Show(this,"已读取「"+target.Title+"」并跳过重复订阅。新订阅默认未勾选。勾选来源和「在日历中显示」，再点「保存并同步」即可使用。","游戏与插件",MessageBoxButton.OK,MessageBoxImage.Information);
+        }
+        internal static CalendarPlugin MergePlugin(List<CalendarPlugin> games,CalendarPlugin item)
+        {
             var target=games.FirstOrDefault(x=>x.Id==item.Id || string.Equals(x.Title,item.Title,StringComparison.OrdinalIgnoreCase));
-            if(target==null){games.Add(item);choices[item.Id]=new HashSet<string>();target=item;}
+            if(target==null){games.Add(item);target=item;}
             else
             {
                 if(target.Region!=item.Region && item.Feeds.Count!=0)
                     throw new InvalidDataException("插件与「"+target.Title+"」当前区服不一致，请先在游戏页切换到"+GameServerOptions.GetDisplayName(item.Region)+"。");
+                if (target.Feeds.Count+item.Feeds.Count(f=>!target.Feeds.Any(t=>t.Signature==f.Signature))>24)
+                    throw new InvalidDataException("合并后超过 24 个订阅，请先移除不需要的来源。");
                 foreach (var feed in item.Feeds)
                 {
                     if (target.Feeds.Any(f=>f.Signature==feed.Signature)) continue;
@@ -262,8 +280,7 @@ namespace LittleCountdown
                     target.ShortLabel=item.ShortLabel;
                 }
             }
-            current=target;RebuildList(true);ShowGame();panel.ScrollToTop();
-            MessageBox.Show(this,"已读取插件并跳过重复订阅。新订阅默认未勾选。检查地址后，勾选来源和「在日历中显示」即可使用。","导入插件",MessageBoxButton.OK,MessageBoxImage.Information);
+            return target;
         }
         private void Export(CalendarPlugin p)
         {

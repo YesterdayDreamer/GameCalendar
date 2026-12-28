@@ -1,0 +1,84 @@
+{
+  "Schema": 1,
+  "Entries": [
+    {
+      "Project": "https://github.com/vmfunc/mmo-calendar",
+      "Description": "国际服英文活动日程，原文链接指向北美 Lodestone。仅显示单次活动，周常等重复规则会跳过。活动时间请与官网核对。",
+      "Plugin": {
+        "Name": "最终幻想 XIV",
+        "ShortLabel": "FF",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "FFXIV 活动",
+            "Address": "https://raw.githubusercontent.com/vmfunc/mmo-calendar/main/ffxiv.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/othyn/go-calendar",
+      "Description": "来自 GO Calendar 的英文活动与社群日。浮动时间以电脑所在时区为准，出行时请核对当地时间。两个日历可以分开选择。",
+      "Plugin": {
+        "Name": "Pokémon GO",
+        "ShortLabel": "GO",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "GO 活动",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__event.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 社群日",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__community_day.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/snutij/esport_ics",
+      "Description": "英雄联盟职业战队赛程。可以只启用自己关注的战队。休赛期可能尚未公布下一场比赛，结束时间仅供参考。",
+      "Plugin": {
+        "Name": "英雄联盟赛事",
+        "ShortLabel": "赛",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "BLG 赛程",
+            "Address": "https://raw.githubusercontent.com/snutij/esport_ics/main/ics/league_of_legends/bilibili-gaming.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "T1 赛程",
+            "Address": "https://raw.githubusercontent.com/snutij/esport_ics/main/ics/league_of_legends/t1.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "Karmine Corp 赛程",
+            "Address": "https://raw.githubusercontent.com/snutij/esport_ics/main/ics/league_of_legends/karmine-corp.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/vmfunc/mmo-calendar",
+      "Description": "PSO2 NGS 日服活动，含日文公告链接。仅显示单次活动，周常等重复规则会跳过。请以日服游戏内时间为准。",
+      "Plugin": {
+        "Name": "梦幻之星 Online 2",
+        "ShortLabel": "PS",
+        "Server": "JP",
+        "Feeds": [
+          {
+            "Name": "PSO2 NGS 活动",
+            "Address": "https://raw.githubusercontent.com/vmfunc/mmo-calendar/main/pso2.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    }
+  ]
+}

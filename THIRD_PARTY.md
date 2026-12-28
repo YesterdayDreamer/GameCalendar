@@ -2,6 +2,14 @@
 
 GameCalendar 是独立桌面工具。项目代码采用 GPL-3.0-only。Windows、.NET Framework 和系统字体由本机提供。项目标识随源码提供。README 截图展示了本机使用的游戏图标与实际活动，相关标识和内容属于各自权利人。公开版程序未内置这些游戏图标，也未附带活动缓存。
 
+## 更新检查
+
+手动选择「检查更新」时，程序向 GitHub API 查询本项目的最新正式版。请求包含应用名称和版本号，不会附上个人日程、订阅地址或配置。确认后才会在浏览器打开发布页。
+
+## 社区目录
+
+[社区目录](docs/community.md)包含 [mmo-calendar](https://github.com/vmfunc/mmo-calendar)、[GO Calendar](https://github.com/othyn/go-calendar) 与 [esport_ics](https://github.com/snutij/esport_ics) 的公开订阅地址及说明。点击「刷新目录」时才从本项目的 GitHub Raw 地址读取新版目录。预览、同步订阅时会访问所选的第三方地址。
+
 ## 活动来源
 
 启用游戏同步后，程序访问所选来源获取日程和公告。上游可能调整接口、暂停服务或缺少某些区服。时间冲突请以游戏内公告为准。以下为部分上游和数据出处。
