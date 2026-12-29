@@ -1,6 +1,6 @@
 # 游戏日历 · GameCalendar
 
-**[下载 Windows x64 便携版](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.0 发布说明](docs/releases/v0.4.0.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
+**[下载 Windows x64 便携版](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.1 发布说明](docs/releases/v0.4.1.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
 
 游戏日历把多款游戏的活动排在同一条 Windows 桌面时间轴上。横条显示每个活动的起止时间，方便你看清哪些活动撞在同一天，哪些奖励还能等到周末再兑换。
 
@@ -41,7 +41,7 @@
 - 也可以直接选本地的 `.ics` 或 `.json` 文件。用[示例活动列表](examples/events.json)试一下，预览中会看到「春日庆典」和晚一周结束的兑换商店。示例日期在 2030 年，预览不受主窗口时间范围限制。
 - 要和朋友分享配置，点 **导出插件**，只勾选公开订阅，并确认网址中没有私人令牌。对方导入并确认来源后即可启用。插件只包含数据，不执行脚本。
 
-截图使用了本机的游戏图标，公开版默认显示简称。想换成图片，可以在「搜图标 / 网址」里搜索或粘贴官网地址，也能选择本地图片。
+20 款内置游戏会自动匹配图标，首次联网加载后，离线也能显示。想换图或给自定义游戏加图标，可以用「搜图标 / 网址」、选本地图片，或设置两个字以内的文字图标。点「恢复默认」即可换回内置游戏的默认图标。
 
 [查看 20 款游戏的区服、来源及自定义字段映射](docs/feeds.md)。
 

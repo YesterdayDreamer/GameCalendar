@@ -11,6 +11,7 @@ namespace LittleCountdown
         public static void Run()
         {
             PluginFeedTests.Run();
+            GameIconCacheTests.Run();
             Check(GameIds.BuiltIn.Select(id=>new CalendarPlugin { Id=id }.IconText()).Distinct().Count() == GameIds.BuiltIn.Length, "distinct fallback icons");
             bool tooLong=false;
             try { CalendarPlugin.NormalizeLabel("一二三"); } catch(InvalidDataException) { tooLong=true; }

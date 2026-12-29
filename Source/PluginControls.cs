@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
+using System.Threading;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
@@ -101,6 +102,47 @@ namespace LittleCountdown
             uint hash=0; foreach(char c in game??"")hash=unchecked(hash*31+c);
             return (Color)ColorConverter.ConvertFromString(colors[hash%colors.Length]);
         }
+        internal static bool UseDefaultIcon(CalendarPlugin item)
+        {
+            return !item.Custom && string.IsNullOrEmpty(item.ShortLabel) && string.IsNullOrEmpty(item.LogoPng)
+                && GameIds.BuiltIn.Contains(item.Id);
+        }
+
+        private static void AttachDefaultIcon(Border border, CalendarPlugin item)
+        {
+            // Creating controls (including in offline tests) must not start network requests.
+            CancellationTokenSource lifetime = null;
+            border.Unloaded += delegate { if (lifetime != null) lifetime.Cancel(); };
+            border.Loaded += async delegate
+            {
+                if (border.Child == null || !UseDefaultIcon(item)) return;
+                if (lifetime != null) lifetime.Cancel();
+                var visible = lifetime = new CancellationTokenSource();
+                try
+                {
+                    while (!visible.IsCancellationRequested && UseDefaultIcon(item))
+                    {
+                        var image = await GameIconCache.Shared.Value.GetAsync(item.Id);
+                        if (visible.IsCancellationRequested || !UseDefaultIcon(item)) return;
+                        if (image != null)
+                        {
+                            border.Background = new ImageBrush(image) { Stretch = Stretch.UniformToFill };
+                            border.Child = null;
+                            return;
+                        }
+                        // A failed request leaves the initials in place, including during offline startup.
+                        await Task.Delay(TimeSpan.FromMinutes(5), visible.Token);
+                    }
+                }
+                catch (OperationCanceledException) { }
+                finally
+                {
+                    if (lifetime == visible) lifetime = null;
+                    visible.Dispose();
+                }
+            };
+        }
+
         public static FrameworkElement GameIcon(CalendarPlugin item,double size)
         {
             BitmapSource bitmap=null;
@@ -123,6 +165,7 @@ namespace LittleCountdown
                 string initials=item.IconText();
                 var text=Label(initials,Math.Round(size*0.39),"#263B52");text.Margin=new Thickness(0);text.HorizontalAlignment=HorizontalAlignment.Center;
                 border.Background=new SolidColorBrush(Tint(item.Id));border.Child=text;
+                if (UseDefaultIcon(item)) AttachDefaultIcon(border, item);
             }
             return border;
         }
