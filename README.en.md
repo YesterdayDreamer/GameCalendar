@@ -2,14 +2,18 @@
 
 **[Windows x64 download](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.2 notes (中文)](docs/releases/v0.4.2.md) · [GPL-3.0-only](LICENSE) · [简体中文](README.md)
 
-A Windows desktop timeline for game events. Compare overlapping events, see which shops will close next and keep separate deadlines for claiming rewards. GameCalendar runs independently of LittleCountdown.
+GameCalendar puts events from the games you play on a single Windows desktop timeline. If you juggle several games, you can see **what to play tonight and what can wait until the weekend** without logging in to each one to check the notices.
+
+Weekly quests in one game reset tomorrow morning. An event in another runs for a week. And that event you finished last week? GameCalendar shows how long you have to claim the rewards and spend your tokens, even when those deadlines differ.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.png">
-  <img src="docs/preview.png" width="837" alt="Seven days of activities for five games, with separate event and shop deadlines">
+  <img src="docs/preview.png" width="837" alt="A seven-day timeline for five games, with 17 minutes left in a Genshin Impact event and two days left to shop in Arknights">
 </picture>
 
-The 20 built-in games load and cache their icons for offline use. If an icon is unavailable, a short label appears until it loads. You can also choose your own image or label.
+In this example, a Genshin Impact event ends in 17 minutes, while an Arknights event shop stays open for two more days. Click a game icon to see that game alone, then click it again to see all five.
+
+GameCalendar runs independently of LittleCountdown. The 20 built-in games load and cache their icons for offline use. If an icon is unavailable, a short label appears until it loads. You can also choose your own image or label.
 
 ## Get started
 
