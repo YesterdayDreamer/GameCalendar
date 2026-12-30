@@ -2,9 +2,9 @@
 
 **[Windows x64 download](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.2 notes (中文)](docs/releases/v0.4.2.md) · [GPL-3.0-only](LICENSE) · [简体中文](README.md)
 
-GameCalendar puts events from the games you play on a single Windows desktop timeline. If you juggle several games, you can see **what to play tonight and what can wait until the weekend** without logging in to each one to check the notices.
+Ever get home from work, finish your dailies in a few games, and realize it’s already bedtime? That new event can wait until the weekend, right? Then you log in on Saturday and **all that’s left is the event shop**.
 
-Weekly quests in one game reset tomorrow morning. An event in another runs for a week. And that event you finished last week? GameCalendar shows how long you have to claim the rewards and spend your tokens, even when those deadlines differ.
+GameCalendar puts events from the games you play on a single timeline on your Windows desktop. You can see which ones end on Friday and which can actually wait until the weekend. Already finished an event? You can still see how long you have to claim your rewards and when the shop closes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.png">

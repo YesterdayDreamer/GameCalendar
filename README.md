@@ -2,9 +2,9 @@
 
 **[下载 Windows x64 便携版](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.2 发布说明](docs/releases/v0.4.2.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
 
-游戏日历把多款游戏的活动排在同一条 Windows 桌面时间轴上。多坑玩家不用挨个登录、翻公告，就能看清**今晚先打什么，哪些能留到周末**。
+你也是个多坑玩家吗？下班回到家，挨个清完日常，差不多就该睡了。新开的活动，留到周末再打吧。好不容易盼到周六，上线一看，**怎么只剩兑换商店了？**
 
-这边的周常明早刷新，那边的活动还有一周。至于上周打完的活动，奖励最晚哪天领、代币还能换几天，日历也会分开标出来。
+在游戏日历里，几款游戏的活动都排在同一条时间轴上。不用挨个上线翻公告，瞄一眼 Windows 桌面，就知道哪些活动周五就结束，哪些真能留到周末。活动打完了，最晚哪天领奖、商店什么时候关，也能分开看。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.png">
