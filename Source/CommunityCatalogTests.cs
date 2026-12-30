@@ -29,7 +29,19 @@ namespace LittleCountdown
         public static void Run()
         {
             var bundled = CommunityCatalog.Bundled();
-            Check(bundled.Entries.All(x => x.Plugin.Feeds.Count > 0), "bundled feed lists");
+            foreach (var plugin in bundled.Entries.Select(e => e.Plugin))
+            {
+                var installed = new List<CalendarPlugin>();
+                if (!plugin.Custom)
+                    installed.Add(new CalendarPlugin { Id = plugin.Id, Server = plugin.Region });
+                var merged = PluginManager.MergePlugin(installed, CalendarPlugin.Import(plugin.Export()));
+                PluginManager.MergePlugin(installed, CalendarPlugin.Import(plugin.Export()));
+                Check(installed.Count == 1 && merged.Region == plugin.Region && merged.Feeds.Count > 0 &&
+                    merged.Feeds.Select(f => f.Signature).SequenceEqual(plugin.Feeds.Select(f => f.Signature)),
+                    "reinstall " + plugin.Title + " " + plugin.Region);
+                Check(plugin.Custom || (merged.ShortLabel == null && merged.LogoPng == null),
+                    "preserve built-in icon for " + plugin.Title);
+            }
             Check(CommunityCatalog.Endpoint("") == null && CommunityCatalog.Endpoint("a/other") == null &&
                 CommunityCatalog.Endpoint("community-test").AbsoluteUri ==
                 "https://raw.githubusercontent.com/community-test/GameCalendar/main/Source/community.json", "fixed endpoint");
@@ -43,6 +55,11 @@ namespace LittleCountdown
             var sample = Read(valid).Entries.Single();
             Check(sample.Matches("GAME") && sample.Matches("Feed") && !sample.Matches("unknown"), "search");
             Check(sample.Plugin.Custom && sample.Plugin.Region == "Global", "custom game and region");
+            Check(sample.Matches("  game   国际服  Feed ") && sample.Matches("global example.org") &&
+                sample.Matches("") && !sample.Matches("Game JP"), "search across fields and region");
+            var japanese = Read(valid.Replace("Global", "JP").Replace("Event list", "请勿与国服混用")).Entries.Single();
+            Check(japanese.Matches("日服 game") && japanese.Matches("game jp") &&
+                !japanese.Matches("国服") && !japanese.Matches("game CN"), "only filter by the actual server");
             foreach (string bad in new[] { "http://example.org/events", "file:///C:/events.ics",
                 "C:/events.ics", "https://localhost/a", "https://u:p@example.org/a",
                 "https://127.0.0.1/a", "https://example.org/calendar?private=1", "https://example.org:8443/ics" })

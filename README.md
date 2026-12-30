@@ -1,10 +1,10 @@
 # 游戏日历 · GameCalendar
 
-**[下载 Windows x64 便携版](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.1 发布说明](docs/releases/v0.4.1.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
+**[下载 Windows x64 便携版](https://github.com/yesterdaydreamer/GameCalendar/releases/latest)** · [v0.4.2 发布说明](docs/releases/v0.4.2.md) · [GPL-3.0-only](LICENSE) · [English](README.en.md)
 
 游戏日历把多款游戏的活动排在同一条 Windows 桌面时间轴上。横条显示每个活动的起止时间，方便你看清哪些活动撞在同一天，哪些奖励还能等到周末再兑换。
 
-**内置 20 款游戏**，可以自己添加新游戏，也能给已有游戏补充信息源。游戏日历可以独立运行，无需安装小倒数。
+**内置 20 款游戏**，也可以通过[社区插件](docs/community.md)添加游戏、给已有游戏补充日程，或接入自己的日历。游戏日历可以独立运行，无需安装小倒数。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.png">
@@ -27,11 +27,15 @@
 
 同一款游戏可以同时选官网和社区日历。只有区服、活动期次和截止节点都对应得上，日历才会合并重复记录。悬停可核对来源，有原文链接时双击即可打开。
 
-## 从社区目录安装日历
+## 社区插件
 
-想跟踪 Pokémon GO 社群日，或只看一支英雄联盟战队的比赛？打开 **游戏与插件 → 社区插件**，搜索游戏或战队。点「测试并预览」核对时间和来源，再点「确认安装」。勾选需要的订阅和「在日历中显示」，最后点「保存并同步」。
+社区插件把游戏名、区服和订阅地址配好了。你可以直接添加《重返未来：1999》，也可以只给《蔚蓝档案》补上总力战日程，或把 Steam 特卖和游戏活动放在一起看。
 
-[社区目录](docs/community.md)另收录 4 款游戏的 7 个公开订阅。目录可以离线浏览，测试和同步订阅时会联网。休赛期可能没有近期比赛。
+1. 打开 **游戏与插件 → 社区插件**，按游戏、区服或来源搜索。可以组合关键词，例如 `蔚蓝档案 日服`。
+2. 选中插件，点 **测试并预览** 核对时间和内容，再点 **确认安装**。
+3. 勾选想看的来源和「在日历中显示」，点 **保存并同步**。新来源默认关闭。
+
+[查看社区目录](docs/community.md)里的 34 个插件和 64 个来源。内置目录可以离线浏览，点「刷新目录」可获取新条目。已安装的订阅不会自动改变。
 
 ## 添加自己的游戏和信息源
 
@@ -88,6 +92,6 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\Tests\Verify.ps1
 - 《明日方舟》的活动、寻访和保全派驻时间由 [PRTS](https://prts.wiki/) 整理，[anything-ics](https://github.com/SmallZombie/anything-ics) 也提供了活动订阅。
 - 《明日方舟：终末地》国服的活动和角色卡池时间可从 [AKEData](https://github.com/NagiYume/AKEDatabase) 维护的数据表中查到。
 - [GameKee](https://www.gamekee.com/) 社区维护了《蔚蓝档案》的活动日历和卡池信息，也为多款游戏整理了周历。
-- 感谢 [mmo-calendar](https://github.com/vmfunc/mmo-calendar)、[GO Calendar](https://github.com/othyn/go-calendar) 和 [esport_ics](https://github.com/snutij/esport_ics) 的维护者为社区目录提供可订阅的游戏活动与比赛赛程。
+- 感谢 [岁岁如约](https://my-koyomi.com/categories/gaming/)、[青花瓷](https://github.com/jacket-sikaha/game-schedule)、[BlueArchive.ics](https://github.com/This-is-XiaoDeng/BlueArchive.ics) 等社区项目的维护者。[社区目录](docs/community.md)列出了各个插件的数据来源。
 
 [GPL-3.0-only](LICENSE) · [联网与第三方说明](THIRD_PARTY.md) · [参与开发](CONTRIBUTING.md)

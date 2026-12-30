@@ -47,9 +47,9 @@ namespace LittleCountdown
             root.Children.Add(footer);
 
             var side = new DockPanel { Width = 218, Margin = new Thickness(0, 0, 14, 0) };
-            filter = Field("", "搜索游戏、战队或项目", 60);
+            filter = Field("", "搜索游戏、区服或来源", 60);
             var finder = new StackPanel();
-            finder.Children.Add(Label("搜索游戏、战队或项目", 12));
+            finder.Children.Add(Label("搜索游戏、区服或来源", 12));
             finder.Children.Add(Pair(filter, ActionButton("清空", () => filter.Clear())));
             DockPanel.SetDock(finder, Dock.Top);
             side.Children.Add(finder);
@@ -71,7 +71,7 @@ namespace LittleCountdown
 
         private string Caption()
         {
-            return (online == null ? "内置目录" : "在线目录") + "    " + catalog.Entries.Count + " 款游戏    " +
+            return (online == null ? "内置目录" : "在线目录") + "    " + catalog.Entries.Count + " 个插件    " +
                 catalog.Entries.Sum(e => e.Plugin.Feeds.Count) + " 个来源";
         }
 

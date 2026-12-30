@@ -69,8 +69,20 @@ namespace LittleCountdown
                     throw new InvalidDataException("请使用不带参数的公开 HTTPS 地址。");
             }
 
-            internal bool Matches(string term)
+            internal bool Matches(string query)
             {
+                return query.Split((char[])null, StringSplitOptions.RemoveEmptyEntries).All(MatchesTerm);
+            }
+
+            private bool MatchesTerm(string term)
+            {
+                // A region filter must not match a different region mentioned in the description or URL.
+                foreach (string server in GameServerOptions.AllServers)
+                {
+                    string region = GameServerOptions.GetDisplayName(server);
+                    if (region.Split(' ').Contains(term, StringComparer.OrdinalIgnoreCase))
+                        return Plugin.Region == server;
+                }
                 return Plugin.Title.IndexOf(term, StringComparison.OrdinalIgnoreCase) >= 0 ||
                     Description.IndexOf(term, StringComparison.OrdinalIgnoreCase) >= 0 ||
                     Project.IndexOf(term, StringComparison.OrdinalIgnoreCase) >= 0 ||

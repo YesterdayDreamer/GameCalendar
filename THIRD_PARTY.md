@@ -8,7 +8,11 @@ GameCalendar 是独立桌面工具。项目代码采用 GPL-3.0-only。Windows�
 
 ## 社区目录
 
-[社区目录](docs/community.md)包含 [mmo-calendar](https://github.com/vmfunc/mmo-calendar)、[GO Calendar](https://github.com/othyn/go-calendar) 与 [esport_ics](https://github.com/snutij/esport_ics) 的公开订阅地址及说明。点击「刷新目录」时才从本项目的 GitHub Raw 地址读取新版目录。预览、同步订阅时会访问所选的第三方地址。
+[社区插件目录](docs/community.md)逐项列出了上游项目和适用区服。发布包只包含公开订阅地址、来源说明和字段映射。点击「刷新目录」时会从本项目的 GitHub Raw 地址读取新版目录。预览和同步订阅时，程序会访问所选来源的网站、GitHub 数据文件或发布附件。
+
+感谢 [岁岁如约](https://my-koyomi.com/categories/gaming/)、[青花瓷](https://github.com/jacket-sikaha/game-schedule)、[BlueArchive.ics](https://github.com/This-is-XiaoDeng/BlueArchive.ics)、[anything-ics](https://github.com/SmallZombie/anything-ics)、[Sekai-World](https://github.com/Sekai-World)、[mmo-calendar](https://github.com/vmfunc/mmo-calendar)、[GO Calendar](https://github.com/othyn/go-calendar)、[WoW Tracker](https://github.com/RadMageIRL/wowtracker) 和 [Warframe Community Developers](https://docs.warframestat.us/) 提供的游戏日程或公开数据。
+
+《斯普拉遁 3》的日历由 [Shiky](https://shiky.me/splatoon3) 基于 [Splatoon3.ink](https://splatoon3.ink/) 的数据生成。请遵循其[数据使用说明](https://github.com/misenhower/splatoon3.ink/wiki/Data-Access)，避免在一小时内反复请求。其他日历来自 [Free Games Calendar](https://freegamescalendar.com/calendar/)、[ARPG Timeline](https://www.arpg-timeline.com/calendar) 与 [esport_ics](https://github.com/snutij/esport_ics)。
 
 ## 活动来源
 

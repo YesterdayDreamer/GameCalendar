@@ -2,8 +2,145 @@
   "Schema": 1,
   "Entries": [
     {
+      "Project": "https://my-koyomi.com/sources/reverse1999/",
+      "Description": "国服限时活动、征集与维护。按活动起止时间查看剩余天数。也可搜索 Reverse 1999。",
+      "Plugin": {
+        "Name": "重返未来：1999",
+        "ShortLabel": "重返",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "重返未来 · 活动与征集",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/reverse1999.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/love-and-deepspace/",
+      "Description": "国服活动、限时许愿和维护。部分活动按全天展示，具体结束时间请看单列的「截止」提醒。",
+      "Plugin": {
+        "Name": "恋与深空",
+        "ShortLabel": "深空",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "恋与深空 · 活动与限时许愿",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/love-and-deepspace.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "FGO（Fate/Grand Order）国服公告。部分开始时间按公告日期标注，实际开服时间以游戏内为准。",
+      "Plugin": {
+        "Name": "命运-冠位指定",
+        "ShortLabel": "冠位",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "FGO · 活动与召唤",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/fgo",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "赛马娘国服活动、庆典与招募，含哔哩哔哩游戏公告链接。",
+      "Plugin": {
+        "Name": "闪耀！优俊少女",
+        "ShortLabel": "优俊",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "优俊少女 · 活动与招募",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/umamusume",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/Sekai-World/sekai-master-db-cn-diff",
+      "Description": "Project SEKAI（世界计划 / 初音未来：缤纷舞台），简体中文活动名。使用活动积分截止时间，不含之后的排名结算和奖励发放。数据文件约 3 MB。",
+      "Plugin": {
+        "Name": "初音未来：缤纷舞台",
+        "ShortLabel": "初音",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "世界计划 · 活动积分",
+            "Address": "https://raw.githubusercontent.com/Sekai-World/sekai-master-db-cn-diff/main/events.json",
+            "Format": "json",
+            "TitleField": "name",
+            "StartField": "startAt",
+            "EndField": "aggregateAt"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/Sekai-World/sekai-master-db-diff",
+      "Description": "Project SEKAI（世界计划 / 初音未来：缤纷舞台），日文活动名。使用活动积分截止时间，不含之后的排名结算和奖励发放。数据文件约 3 MB。",
+      "Plugin": {
+        "Name": "世界计划（日服）",
+        "ShortLabel": "世日",
+        "Server": "JP",
+        "Feeds": [
+          {
+            "Name": "世界计划 · 活动积分",
+            "Address": "https://raw.githubusercontent.com/Sekai-World/sekai-master-db-diff/main/events.json",
+            "Format": "json",
+            "TitleField": "name",
+            "StartField": "startAt",
+            "EndField": "aggregateAt"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/Sekai-World/sekai-master-db-en-diff",
+      "Description": "Project SEKAI（世界计划 / 初音未来：缤纷舞台），英文活动名。使用活动积分截止时间，不含之后的排名结算和奖励发放。数据文件约 3 MB。",
+      "Plugin": {
+        "Name": "世界计划（国际服）",
+        "ShortLabel": "世国",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "世界计划 · 活动积分",
+            "Address": "https://raw.githubusercontent.com/Sekai-World/sekai-master-db-en-diff/main/events.json",
+            "Format": "json",
+            "TitleField": "name",
+            "StartField": "startAt",
+            "EndField": "aggregateAt"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/final-fantasy-xiv/",
+      "Description": "FF14 国服限时玩法、节日活动、奖励截止、版本与维护。与国际服日历分开订阅。",
+      "Plugin": {
+        "Name": "最终幻想 XIV 国服",
+        "ShortLabel": "14",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "FF14 国服活动",
+            "Address": "https://my-koyomi.com/ical/gaming/updates/final-fantasy-xiv.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
       "Project": "https://github.com/vmfunc/mmo-calendar",
-      "Description": "国际服英文活动日程，原文链接指向北美 Lodestone。仅显示单次活动，周常等重复规则会跳过。活动时间请与官网核对。",
+      "Description": "FF14 / FFXIV 国际服英文活动与维护，参考北美 Lodestone。只显示单次日程，部分时间由上游推算。",
       "Plugin": {
         "Name": "最终幻想 XIV",
         "ShortLabel": "FF",
@@ -18,8 +155,118 @@
       }
     },
     {
+      "Project": "https://docs.warframestat.us/",
+      "Description": "Warframe 国际服 PC 的实时轮换。虚空商人显示角色名，猎杀和突击显示首领，警报显示任务地点。单项暂时为空时可稍后再试。",
+      "Plugin": {
+        "Name": "星际战甲",
+        "ShortLabel": "WF",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "虚空商人",
+            "Address": "https://api.warframestat.us/pc/voidTrader",
+            "Format": "json",
+            "TitleField": "character",
+            "StartField": "activation",
+            "EndField": "expiry"
+          },
+          {
+            "Name": "执刑官猎杀",
+            "Address": "https://api.warframestat.us/pc/archonHunt",
+            "Format": "json",
+            "TitleField": "boss",
+            "StartField": "activation",
+            "EndField": "expiry"
+          },
+          {
+            "Name": "每日突击",
+            "Address": "https://api.warframestat.us/pc/sortie",
+            "Format": "json",
+            "TitleField": "boss",
+            "StartField": "activation",
+            "EndField": "expiry"
+          },
+          {
+            "Name": "任务警报",
+            "Address": "https://api.warframestat.us/pc/alerts",
+            "Format": "json",
+            "TitleField": "mission.node",
+            "StartField": "activation",
+            "EndField": "expiry"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://shiky.me/splatoon3",
+      "Description": "Splatoon 3（喷射战士 3）的场地与模式轮换，英文日程来自 Splatoon3.ink。普通对战等每两小时轮换，建议只勾选常玩的模式。",
+      "Plugin": {
+        "Name": "斯普拉遁 3",
+        "ShortLabel": "喷3",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "鲑鱼跑 · 打工轮换",
+            "Address": "https://splatoon.shiky.me/salmonrun",
+            "Format": "ics"
+          },
+          {
+            "Name": "祭典、大型跑与挑战",
+            "Address": "https://splatoon.shiky.me/special",
+            "Format": "ics"
+          },
+          {
+            "Name": "一般比赛 · 涂地",
+            "Address": "https://splatoon.shiky.me/regular",
+            "Format": "ics"
+          },
+          {
+            "Name": "蛮颓比赛",
+            "Address": "https://splatoon.shiky.me/bankara",
+            "Format": "ics"
+          },
+          {
+            "Name": "X 比赛",
+            "Address": "https://splatoon.shiky.me/x",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/RadMageIRL/wowtracker",
+      "Description": "WoW 国际服节日与定期活动。按版本和地区选择一项即可。英文标题带 Predicted 的时间为预测值，Not known yet 表示后续安排尚未公布。",
+      "Plugin": {
+        "Name": "魔兽世界",
+        "ShortLabel": "魔兽",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "正式服 · 美服",
+            "Address": "https://radmagelabs.com/wow/calendar/retail-americas.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "正式服 · 欧服",
+            "Address": "https://radmagelabs.com/wow/calendar/retail-europe.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "WoW Forever · 美服",
+            "Address": "https://radmagelabs.com/wow/calendar/forever-americas.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "WoW Forever · 欧服",
+            "Address": "https://radmagelabs.com/wow/calendar/forever-europe.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
       "Project": "https://github.com/othyn/go-calendar",
-      "Description": "来自 GO Calendar 的英文活动与社群日。浮动时间以电脑所在时区为准，出行时请核对当地时间。两个日历可以分开选择。",
+      "Description": "宝可梦 GO 的活动、社群日、团体战与对战联盟等，可按玩法选择。GO Calendar 提供英文日程，浮动时间按电脑所在时区显示。",
       "Plugin": {
         "Name": "Pokémon GO",
         "ShortLabel": "GO",
@@ -33,6 +280,396 @@
           {
             "Name": "GO 社群日",
             "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__community_day.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 团体战轮换",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__raid_battles.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 团体战时刻",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__raid_hour.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 团体战日",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__raid_day.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 聚焦时刻",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__pokemon_spotlight_hour.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 对战联盟",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__go_battle_league.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 极巨对战",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__max_battles.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO GO 通行证",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__go_pass.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO 赛季",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__season.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "GO GO Tour",
+            "Address": "https://github.com/othyn/go-calendar/releases/latest/download/gocal__pokemon_go_tour.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/vmfunc/mmo-calendar",
+      "Description": "PSO2 NGS 日服活动，含日文公告链接。仅显示单次活动，周常等重复规则会跳过。请以日服游戏内时间为准。",
+      "Plugin": {
+        "Name": "梦幻之星 Online 2",
+        "ShortLabel": "PS",
+        "Server": "JP",
+        "Feeds": [
+          {
+            "Name": "PSO2 NGS 活动",
+            "Address": "https://raw.githubusercontent.com/vmfunc/mmo-calendar/main/pso2.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/steam-sales/",
+      "Description": "Steam 春夏秋冬特卖、新品节和主题游戏节。日程按活动区间显示。",
+      "Plugin": {
+        "Name": "Steam 特卖与游戏节",
+        "ShortLabel": "折扣",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "Steam 特卖与游戏节",
+            "Address": "https://my-koyomi.com/ical/gaming/platform/steam-sales.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://freegamescalendar.com/calendar/",
+      "Description": "可分开订阅免费入库、PlayStation Plus 和 Prime Gaming。部分条目只有日期，地区、会员资格与实际领取截止请在商店核对。",
+      "Plugin": {
+        "Name": "游戏限免与会免",
+        "ShortLabel": "限免",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "免费入库 · Epic 等平台",
+            "Address": "https://freegamescalendar.com/feeds/free-to-keep.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "PlayStation Plus 月度游戏",
+            "Address": "https://freegamescalendar.com/feeds/playstation.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "Prime Gaming 会员游戏",
+            "Address": "https://freegamescalendar.com/feeds/prime-gaming.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/game-releases/",
+      "Description": "RAWG 的 PC、PlayStation、Xbox 和 Switch 新游发售日期。多款游戏可能合并在同一天，时段表示发售日。",
+      "Plugin": {
+        "Name": "新游发售",
+        "ShortLabel": "发售",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "PC 与主机新游",
+            "Address": "https://my-koyomi.com/ical/gaming/rawg-releases.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://www.arpg-timeline.com/calendar",
+      "Description": "ARPG 新赛季、发布与前瞻直播。按条目开始时间看开服或开播时间，结束时间只表示日历提示窗口。",
+      "Plugin": {
+        "Name": "动作 RPG 赛季",
+        "ShortLabel": "季",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "ARPG · 新赛季与发布",
+            "Address": "https://www.arpg-timeline.com/calendar/subscribe",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/This-is-XiaoDeng/BlueArchive.ics",
+      "Description": "蔚蓝档案国服。可只订阅总力战与大决战，或单独加入活动和卡池。同期卡池合并显示。请先在游戏页选好国服。",
+      "Plugin": {
+        "Id": "bluearchive",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "国服 · 总力战与大决战",
+            "Address": "https://ba-ics.thisisxd.top/cn/assault.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "国服 · 活动与掉落加成",
+            "Address": "https://ba-ics.thisisxd.top/cn/event.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "国服 · 同期卡池",
+            "Address": "https://ba-ics.thisisxd.top/cn/card/merged.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/This-is-XiaoDeng/BlueArchive.ics",
+      "Description": "蔚蓝档案日服。可只订阅总力战与大决战，或单独加入活动和卡池。同期卡池合并显示。请先在游戏页选好日服。",
+      "Plugin": {
+        "Id": "bluearchive",
+        "Server": "JP",
+        "Feeds": [
+          {
+            "Name": "日服 · 总力战与大决战",
+            "Address": "https://ba-ics.thisisxd.top/jp/assault.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "日服 · 活动与掉落加成",
+            "Address": "https://ba-ics.thisisxd.top/jp/event.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "日服 · 同期卡池",
+            "Address": "https://ba-ics.thisisxd.top/jp/card/merged.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/This-is-XiaoDeng/BlueArchive.ics",
+      "Description": "蔚蓝档案国际服。可只订阅总力战与大决战，或单独加入活动和卡池。同期卡池合并显示。请先在游戏页选好国际服。",
+      "Plugin": {
+        "Id": "bluearchive",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "国际服 · 总力战与大决战",
+            "Address": "https://ba-ics.thisisxd.top/in/assault.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "国际服 · 活动与掉落加成",
+            "Address": "https://ba-ics.thisisxd.top/in/event.ics",
+            "Format": "ics"
+          },
+          {
+            "Name": "国际服 · 同期卡池",
+            "Address": "https://ba-ics.thisisxd.top/in/card/merged.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "国服祈愿、限时活动与版本福利。和已有公告来源可能重叠，可先预览再选用。",
+      "Plugin": {
+        "Id": "genshin",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "原神 · 国服公告",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/genshin",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "国服限时活动、调频和版本前瞻。部分更新与维护公告标注的是公告展示时间。",
+      "Plugin": {
+        "Id": "zzz",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "绝区零 · 国服公告",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/zzz",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/honkai-star-rail/",
+      "Description": "星穹铁道国服版本活动、跃迁和周期玩法。部分活动含全天区间和独立的「截止」提醒，精确时间请看后者。",
+      "Plugin": {
+        "Id": "starrail",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "星铁 · 版本与跃迁",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/honkai-star-rail.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "国服活动、寻访和时装上架公告。部分活动按公告发布时间开始，兑换期限请核对游戏内说明。",
+      "Plugin": {
+        "Id": "arknights",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "明日方舟 · 限时公告",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/ak",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/SmallZombie/anything-ics",
+      "Description": "明日方舟：终末地国服活动、签到和补给。作为已有日历的可选补充。",
+      "Plugin": {
+        "Id": "endfield",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "终末地 · 限时活动",
+            "Address": "https://avgt.ink/ics/end-event.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/SmallZombie/anything-ics",
+      "Description": "鸣潮国服活动日程，按每期活动的完整时间段显示。",
+      "Plugin": {
+        "Id": "ww",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "鸣潮 · 版本活动",
+            "Address": "https://avgt.ink/ics/ww-event.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "战双帕弥什国服限时关卡、版本活动和补给。",
+      "Plugin": {
+        "Id": "pgr",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "战双 · 版本活动",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/pns",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/honkai-impact-3rd/",
+      "Description": "国服补给、限时活动和兑换截止。部分活动含全天区间和独立的「截止」提醒，精确时间请看后者。",
+      "Plugin": {
+        "Id": "bh3",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "崩坏3 · 补给与活动",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/honkai-impact-3rd.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/neverness-to-everness/",
+      "Description": "国服限时活动与卡池。部分活动含全天区间和独立的「截止」提醒，精确时间请看后者。",
+      "Plugin": {
+        "Id": "nte",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "异环 · 活动与卡池",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/neverness-to-everness.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/infinity-nikki/",
+      "Description": "国服限时活动、卡池与维护。部分活动含全天区间和独立的「截止」提醒，精确时间请看后者。",
+      "Plugin": {
+        "Id": "infinitynikki",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "无限暖暖 · 活动与卡池",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/infinity-nikki.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://my-koyomi.com/sources/nikke-cn/",
+      "Description": "胜利女神：新的希望国服日程，请先在游戏页选择国服。部分活动含全天区间和独立的「截止」提醒，精确时间请看后者。",
+      "Plugin": {
+        "Id": "nikke",
+        "Server": "CN",
+        "Feeds": [
+          {
+            "Name": "妮姬 · 国服活动",
+            "Address": "https://my-koyomi.com/ical/gaming/gacha/nikke-cn.ics",
+            "Format": "ics"
+          }
+        ]
+      }
+    },
+    {
+      "Project": "https://github.com/jacket-sikaha/game-schedule",
+      "Description": "NIKKE 国际服签到、活动与时装日程。上游可能只覆盖部分活动，使用前请确认区服。",
+      "Plugin": {
+        "Id": "nikke",
+        "Server": "Global",
+        "Feeds": [
+          {
+            "Name": "妮姬 · 国际服活动",
+            "Address": "https://gebc.lee-sikaha.cloudns.ch/ics/nikke",
             "Format": "ics"
           }
         ]
@@ -59,22 +696,6 @@
           {
             "Name": "Karmine Corp 赛程",
             "Address": "https://raw.githubusercontent.com/snutij/esport_ics/main/ics/league_of_legends/karmine-corp.ics",
-            "Format": "ics"
-          }
-        ]
-      }
-    },
-    {
-      "Project": "https://github.com/vmfunc/mmo-calendar",
-      "Description": "PSO2 NGS 日服活动，含日文公告链接。仅显示单次活动，周常等重复规则会跳过。请以日服游戏内时间为准。",
-      "Plugin": {
-        "Name": "梦幻之星 Online 2",
-        "ShortLabel": "PS",
-        "Server": "JP",
-        "Feeds": [
-          {
-            "Name": "PSO2 NGS 活动",
-            "Address": "https://raw.githubusercontent.com/vmfunc/mmo-calendar/main/pso2.ics",
             "Format": "ics"
           }
         ]

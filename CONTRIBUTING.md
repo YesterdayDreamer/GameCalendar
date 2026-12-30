@@ -4,7 +4,7 @@
 
 涉及桌面行为时，在有图形桌面的本机运行 `powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\Tests\Test-Desktop.ps1`。测试窗口位于单独创建的非交互桌面。另请实机检查 Win+D、主动隐藏、休眠唤醒和多显示器切换。
 
-提交新游戏、战队或订阅前，请先阅读[社区目录贡献说明](docs/community.md)。
+提交新游戏或补充订阅前，请先阅读[社区目录贡献说明](docs/community.md)。
 
 ## 准备发布
 
